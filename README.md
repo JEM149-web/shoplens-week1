@@ -1,26 +1,13 @@
-# ShopLens - Week 1: SQL Basics
+# ShopLens - Semaine 2 : JOINs et chiffre d'affaires (PostgreSQL)
 
-A small e-commerce database built with SQL to practice core concepts.
+## Nouveautés
+- Table `order_items` : une commande peut contenir plusieurs produits
+- Contraintes FOREIGN KEY, NOT NULL et CHECK
+- JOIN, LEFT JOIN, GROUP BY, HAVING
 
-## What I built
-- 3 tables: customers, products, orders
-- Relationships with primary keys and foreign keys
-- Sample data for a fictional online shop in Côte d'Ivoire
-
-## What I practiced
-- SELECT and WHERE
-- JOIN across 3 tables
-- GROUP BY with SUM and COUNT
-- ORDER BY
-
-## Key result
-Top customer by total spent: Grâce Kouassi with 406,000 FCFA.
-
-## Screenshots
-![Query result 1](Capture1.png)
-![Total spent per customer](Capture22.png)
-
-## Files
-- schema.sql: table creation
-- seed.sql: sample data
-- queries.sql: analysis queries
+## Exécution (dans l'ordre)
+1. schema.sql (supprime et recrée les tables)
+2. seed.sql
+3. queries.sql
+4. tests.sql (chaque insertion doit être rejetée)
+5.
